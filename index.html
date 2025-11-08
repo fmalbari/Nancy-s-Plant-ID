@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nancy's Plant Checker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a more subtle look */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #2d3748; /* dark gray track */
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #718096; /* medium gray thumb */
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a0aec0; /* lighter gray thumb on hover */
+      }
+      .zoom-button {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: rgba(20, 20, 20, 0.7);
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.2s;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        cursor: pointer;
+        backdrop-filter: blur(4px);
+      }
+      .zoom-button:hover:not(:disabled) {
+          background-color: rgba(40, 40, 40, 0.9);
+      }
+      .zoom-button:disabled {
+          opacity: 0.5;
+          cursor: not-allowed;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-black">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

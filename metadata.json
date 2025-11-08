@@ -1,0 +1,7 @@
+{
+  "name": "Nancy's Plant Checker",
+  "description": "Nancy's Plant Checker is an AI-powered gardening assistant that identifies plants from photos, provides detailed care instructions, and answers gardening questions through a helpful chatbot.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
